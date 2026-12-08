@@ -21,7 +21,7 @@ class MainActivity : AppCompatActivity() {
 
     // ===== আপনার কন্টাক্ট (নাম = নম্বর, দেশের কোডসহ, + ছাড়া) =====
     private val contacts = mapOf(
-        "রাহুল" to "8801XXXXXXXXX",
+        "রাহুল" to "8801780143304",
         "আম্মু" to "8801XXXXXXXXX"
     )
 
